@@ -156,9 +156,9 @@ Flowise 支持不同的环境变量来配置您的实例。您可以在 `package
 
         [![Deploy](https://pub-da36157c854648669813f3f76c526c2b.r2.dev/deploy-on-elestio-black.png)](https://elest.io/open-source/flowiseai)
 
-    -   [Sealos](https://template.sealos.io/deploy?templateName=flowise)
+    -   [Sealos](https://sealos.io/products/app-store/flowise)
 
-        [![部署到 Sealos](https://sealos.io/Deploy-on-Sealos.svg)](https://template.sealos.io/deploy?templateName=flowise)
+        [![部署到 Sealos](https://sealos.io/Deploy-on-Sealos.svg)](https://sealos.io/products/app-store/flowise)
 
     -   [RepoCloud](https://repocloud.io/details/?app_id=29)
 

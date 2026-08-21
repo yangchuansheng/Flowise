@@ -208,9 +208,9 @@ Deploy Flowise self-hosted in your existing infrastructure, we support various [
 
         [![Deploy on Elestio](https://elest.io/images/logos/deploy-to-elestio-btn.png)](https://elest.io/open-source/flowiseai)
 
-    -   [Sealos](https://template.sealos.io/deploy?templateName=flowise)
+    -   [Sealos](https://sealos.io/products/app-store/flowise)
 
-        [![Deploy on Sealos](https://sealos.io/Deploy-on-Sealos.svg)](https://template.sealos.io/deploy?templateName=flowise)
+        [![Deploy on Sealos](https://sealos.io/Deploy-on-Sealos.svg)](https://sealos.io/products/app-store/flowise)
 
     -   [RepoCloud](https://repocloud.io/details/?app_id=29)
 
